@@ -17,7 +17,7 @@ const menuInmuebles = document.getElementById("menu-inmuebles");
 const contenedorDropdown = document.querySelector(".dropdown");
 
 if (btnInmuebles && menuInmuebles) {
-  
+
   // Al hacer clic en la palabra "Inmuebles"
   btnInmuebles.addEventListener("click", (e) => {
     e.preventDefault(); // Evita que salte al inicio de la página por el #
@@ -139,7 +139,7 @@ if (gridPropiedades) {
 
 // REVEAL ANIMATION
 
-function reveal(){
+function reveal() {
 
   const reveals = document.querySelectorAll(".reveal");
 
@@ -149,7 +149,7 @@ function reveal(){
     const revealTop = element.getBoundingClientRect().top;
     const revealPoint = 100;
 
-    if(revealTop < windowHeight - revealPoint){
+    if (revealTop < windowHeight - revealPoint) {
       element.classList.add("active");
     }
 
@@ -168,7 +168,7 @@ const modalExito = document.getElementById("modal-exito");
 const btnModalAceptar = document.getElementById("btn-modal-aceptar");
 const modalMensajeTexto = document.getElementById("modal-mensaje-texto");
 
-if(form && modalExito && btnModalAceptar){
+if (form && modalExito && btnModalAceptar) {
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -179,7 +179,7 @@ if(form && modalExito && btnModalAceptar){
     const mensaje = document.getElementById("mensaje").value.trim();
 
     // 1. CONTROL DE ERROR: Si falta algún campo vacío
-    if(nombre === "" || telefono === "" || email === "" || mensaje === ""){
+    if (nombre === "" || telefono === "" || email === "" || mensaje === "") {
       // Cambiamos el texto del modal por el mensaje de error
       modalMensajeTexto.innerText = "Por favor, completá todos los campos antes de enviar la consulta.";
       // Abrimos el cartel

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,20 +9,21 @@
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
 
-<header id="header">
-  <div class="container nav-container">
+  <header id="header">
+    <div class="container nav-container">
 
-    <div class="logo">
-      LuxuryEstate
-    </div>
+      <div class="logo">
+        LuxuryEstate
+      </div>
 
-    <nav id="nav">
-      <ul class="nav-links">
-        <li><a href="../index.html">Home</a></li>
-        
-        <li class="dropdown">
+      <nav id="nav">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+
+          <li class="dropdown">
             <a href="#" class="dropdown-toggle active" id="btn-inmuebles">
               Inmuebles <span class="arrow">▾</span>
             </a>
@@ -30,35 +32,35 @@
               <li><a href="inmuebles.html?tipo=alquiler">Alquiler</a></li>
             </ul>
           </li>
-        
-        <li><a href="nosotros.html">Nosotros</a></li>
-        <li><a href="galeria.html">Galería</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
 
-    <div class="hamburger" id="hamburger">
-      <span></span>
-      <span></span>
-      <span></span>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
     </div>
+  </header>
 
-  </div>
-</header>
-
-<section class="inmuebles-section">
+  <section class="inmuebles-section">
     <div class="container">
-      
+
       <div class="inmuebles-header">
         <h2 id="titulo-propiedades">Inmuebles Disponibles</h2>
         <hr class="linea-decorativa">
       </div>
 
       <div class="inmuebles-wrapper">
-        
+
         <aside class="filtros-sidebar">
           <form id="form-filtros">
-            
+
             <div class="filtro-grupo">
               <h3>Rango de Precio</h3>
               <div class="inputs-rango">
@@ -102,88 +104,93 @@
         </aside>
 
         <main class="propiedades-grid" id="grid-propiedades">
-  
-  <!-- Tarjeta 1 (Alquiler) -->
-  <div class="propiedad-card" data-contrato="alquiler" data-precio="1000" data-ambientes="2" data-calle="cordoba" data-codigo="2800">
-    <div class="card-img">
-      <img src="../img/img-casa-moreno.webp" alt="Córdoba 2800">
-    </div>
-    <div class="card-info">
-      <div class="info-principal">
-        <h3>CÓRDOBA 2800 - ARAUCARIAS</h3>
-        <p class="localidad">MORENO</p>
-      </div>
-      <div class="info-precio">$ 1.000</div>
-    </div>
-  </div>
 
-  <!-- Tarjeta 2 (Alquiler) -->
-  <div class="propiedad-card" data-contrato="alquiler" data-precio="1500" data-ambientes="1" data-calle="corrientes" data-codigo="700">
-    <div class="card-img">
-      <img src="../img/img-casa-corrientes.webp" alt="corrientes 700">
-    </div>
-    <div class="card-info">
-      <div class="info-principal">
-        <h3>CORRIENTES 700 - ARAUCARIAS</h3>
-        <p class="localidad">MERLO</p>
-      </div>
-      <div class="info-precio">$ 1500</div>
-    </div>
-  </div>
+          <!-- Tarjeta 1 (Alquiler) -->
+          <div class="propiedad-card" data-contrato="alquiler" data-precio="1000" data-ambientes="2"
+            data-calle="cordoba" data-codigo="2800">
+            <div class="card-img">
+              <img src="../img/img-casa-moreno.webp" alt="Córdoba 2800">
+            </div>
+            <div class="card-info">
+              <div class="info-principal">
+                <h3>CÓRDOBA 2800 - ARAUCARIAS</h3>
+                <p class="localidad">MORENO</p>
+              </div>
+              <div class="info-precio">$ 1.000</div>
+            </div>
+          </div>
 
-  <!-- Tarjeta 3 (Venta) -->
-  <div class="propiedad-card" data-contrato="venta" data-precio="1600000" data-ambientes="4" data-calle="sarmiento" data-codigo="1500">
-    <div class="card-img">
-      <img src="../img/img-casa-castelar.webp" alt="Arredondo 2300">
-    </div>
-    <div class="card-info">
-      <div class="info-principal">
-        <h3>SARMIENTO 1500</h3>
-        <p class="localidad">CASTELAR NORTE</p>
-      </div>
-      <div class="info-precio">$ 1.600.000</div>
-    </div>
-  </div>
-  <p id="sin-resultados" class="no-results-msg">
-    <i class="fa-solid fa-circle-info"></i> No se encontraron inmuebles que coincidan con los filtros seleccionados.
-  </p>
+          <!-- Tarjeta 2 (Alquiler) -->
+          <div class="propiedad-card" data-contrato="alquiler" data-precio="1500" data-ambientes="1"
+            data-calle="corrientes" data-codigo="700">
+            <div class="card-img">
+              <img src="../img/img-casa-corrientes.webp" alt="corrientes 700">
+            </div>
+            <div class="card-info">
+              <div class="info-principal">
+                <h3>CORRIENTES 700 - ARAUCARIAS</h3>
+                <p class="localidad">MERLO</p>
+              </div>
+              <div class="info-precio">$ 1500</div>
+            </div>
+          </div>
 
-</main>
+          <!-- Tarjeta 3 (Venta) -->
+          <div class="propiedad-card" data-contrato="venta" data-precio="1600000" data-ambientes="4"
+            data-calle="sarmiento" data-codigo="1500">
+            <div class="card-img">
+              <img src="../img/img-casa-castelar.webp" alt="Arredondo 2300">
+            </div>
+            <div class="card-info">
+              <div class="info-principal">
+                <h3>SARMIENTO 1500</h3>
+                <p class="localidad">CASTELAR NORTE</p>
+              </div>
+              <div class="info-precio">$ 1.600.000</div>
+            </div>
+          </div>
+          <p id="sin-resultados" class="no-results-msg">
+            <i class="fa-solid fa-circle-info"></i> No se encontraron inmuebles que coincidan con los filtros
+            seleccionados.
+          </p>
+
+        </main>
 
       </div>
     </div>
   </section>
 
-<footer>
-  <div class="container footer-container">
+  <footer>
+    <div class="container footer-container">
 
-    <div class="footer-section">
-      <h3>LuxuryEstate</h3>
-      <p>Av. Siempre Viva 123</p>
-    </div>
-
-    <div class="footer-section">
-      <h3>Contacto</h3>
-      <p>+54 11 1234-5678</p>
-      <p>info@luxuryestate.com</p>
-    </div>
-
-    <div class="footer-section">
-      
-      <div class="social-icons">
-        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+      <div class="footer-section">
+        <h3>LuxuryEstate</h3>
+        <p>Av. Siempre Viva 123</p>
       </div>
+
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>+54 11 1234-5678</p>
+        <p>info@luxuryestate.com</p>
+      </div>
+
+      <div class="footer-section">
+
+        <div class="social-icons">
+          <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+
     </div>
 
-  </div>
+    <div class="copy">
+      © 2026 LuxuryEstate - Todos los derechos reservados
+    </div>
+  </footer>
 
-  <div class="copy">
-    © 2026 LuxuryEstate - Todos los derechos reservados
-  </div>
-</footer>
-
-<script src="../js/script.js"></script>
+  <script src="../js/script.js"></script>
 
 </body>
+
 </html>

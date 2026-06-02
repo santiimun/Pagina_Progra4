@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,19 +9,20 @@
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
-    <header id="header">
-  <div class="container nav-container">
+  <header id="header">
+    <div class="container nav-container">
 
-    <div class="logo">
-      LuxuryEstate
-    </div>
+      <div class="logo">
+        LuxuryEstate
+      </div>
 
-    <nav id="nav">
-      <ul class="nav-links">
-        <li><a href="../index.html">Home</a></li>
-        
-        <li class="dropdown">
+      <nav id="nav">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+
+          <li class="dropdown">
             <a href="#" class="dropdown-toggle" id="btn-inmuebles">
               Inmuebles <span class="arrow">▾</span>
             </a>
@@ -29,110 +31,111 @@
               <li><a href="inmuebles.html?tipo=alquiler">Alquiler</a></li>
             </ul>
           </li>
-        
-        <li><a href="nosotros.html">Nosotros</a></li>
-        <li><a href="galeria.html">Galería</a></li>
-        <li><a href="#" class="active">Contacto</a></li>
-      </ul>
-    </nav>
 
-    <div class="hamburger" id="hamburger">
-      <span></span>
-      <span></span>
-      <span></span>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="#" class="active">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
     </div>
+  </header>
 
-  </div>
-</header>
+  <section class="contacto-section">
+    <div class="container">
 
-<section class="contacto-section">
-  <div class="container">
+      <div class="contacto-header">
+        <h2>Contacto</h2>
+        <hr class="linea-decorativa">
+      </div>
 
-    <div class="contacto-header">
-      <h2>Contacto</h2>
-      <hr class="linea-decorativa">
+      <div class="contacto-wrapper">
+
+        <form class="contact-form" id="form">
+          <div class="form-group">
+            <input type="text" id="nombre" placeholder="Nombre">
+          </div>
+
+          <div class="form-group">
+            <input type="text" id="telefono" placeholder="Teléfono">
+          </div>
+
+          <div class="form-group">
+            <input type="email" id="email" placeholder="E-mail">
+          </div>
+
+          <div class="form-group">
+            <textarea id="mensaje" rows="6" placeholder="Consulta"></textarea>
+          </div>
+
+          <button type="submit" class="btn-enviar">
+            ENVIAR CONSULTA
+          </button>
+        </form>
+
+        <div class="contacto-info-mapa">
+
+          <div class="mapa-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.4273297116773!2d-58.64431562425816!3d-34.643878072939886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcbe3451bfd763%3A0x6739d784a0d8e874!2sArredondo%202392%2C%20B1712%20Castelar%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1717281000000!5m2!1ses-419!2sar"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <div class="datos-contacto">
+            <p class="direccion">AV. SIEMPRE VIVA 123, PALERMO, BUENOS AIRES</p>
+
+          </div>
+
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="contacto-wrapper">
-
-      <form class="contact-form" id="form">
-        <div class="form-group">
-          <input type="text" id="nombre" placeholder="Nombre">
-        </div>
-
-        <div class="form-group">
-          <input type="text" id="telefono" placeholder="Teléfono">
-        </div>
-
-        <div class="form-group">
-          <input type="email" id="email" placeholder="E-mail">
-        </div>
-
-        <div class="form-group">
-          <textarea id="mensaje" rows="6" placeholder="Consulta"></textarea>
-        </div>
-
-        <button type="submit" class="btn-enviar">
-          ENVIAR CONSULTA
-        </button>
-      </form>
-
-      <div class="contacto-info-mapa">
-        
-        <div class="mapa-container">
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.4273297116773!2d-58.64431562425816!3d-34.643878072939886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcbe3451bfd763%3A0x6739d784a0d8e874!2sArredondo%202392%2C%20B1712%20Castelar%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1717281000000!5m2!1ses-419!2sar" 
-            allowfullscreen="" 
-            loading="lazy" 
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
-        </div>
-
-       <div class="datos-contacto">
-  <p class="direccion">AV. SIEMPRE VIVA 123, PALERMO, BUENOS AIRES</p>
-  
-</div>
-
-      </div> </div> </div>
-</section>
-
-<div id="modal-exito" class="modal-contacto">
+  <div id="modal-exito" class="modal-contacto">
     <div class="modal-contacto-contenido">
       <p id="modal-mensaje-texto">¡Muchas gracias! Tu consulta fue enviada con éxito.</p>
       <button id="btn-modal-aceptar" class="btn-modal">Aceptar</button>
     </div>
   </div>
 
-<footer>
-  <div class="container footer-container">
+  <footer>
+    <div class="container footer-container">
 
-    <div class="footer-section">
-      <h3>LuxuryEstate</h3>
-      <p>Av. Siempre Viva 123</p>
-    </div>
-
-    <div class="footer-section">
-      <h3>Contacto</h3>
-      <p>+54 11 1234-5678</p>
-      <p>info@luxuryestate.com</p>
-    </div>
-
-    <div class="footer-section">
-      
-      <div class="social-icons">
-        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+      <div class="footer-section">
+        <h3>LuxuryEstate</h3>
+        <p>Av. Siempre Viva 123</p>
       </div>
+
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>+54 11 1234-5678</p>
+        <p>info@luxuryestate.com</p>
+      </div>
+
+      <div class="footer-section">
+
+        <div class="social-icons">
+          <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+
     </div>
 
-  </div>
+    <div class="copy">
+      © 2026 LuxuryEstate - Todos los derechos reservados
+    </div>
+  </footer>
 
-  <div class="copy">
-    © 2026 LuxuryEstate - Todos los derechos reservados
-  </div>
-</footer>
-
-<script src="../js/script.js"></script>
+  <script src="../js/script.js"></script>
 
 </body>
+
 </html>

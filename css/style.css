@@ -1,23 +1,23 @@
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  scroll-behavior:smooth;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
-body{
-  font-family:Arial, sans-serif;
-  background:#f8f8f8;
-  color:#222;
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  color: #222;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
 
-.container{
-  width:90%;
-  max-width:1200px;
-  margin:auto;
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
 }
 
 /* HEADER */
@@ -29,8 +29,9 @@ header {
   left: 0;
   z-index: 1000;
   padding: 20px 0;
-  background-color: #111; /* Se queda oscuro permanentemente */
-  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  background-color: #111;
+  /* Se queda oscuro permanentemente */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
 }
 
 .nav-container {
@@ -55,8 +56,10 @@ header {
 .nav-links a {
   text-decoration: none;
   color: white;
-  position: relative; /* Base obligatoria para posicionar la línea */
-  padding-bottom: 8px; /* Espacio entre el texto y la línea */
+  position: relative;
+  /* Base obligatoria para posicionar la línea */
+  padding-bottom: 8px;
+  /* Espacio entre el texto y la línea */
   transition: color 0.3s ease;
 }
 
@@ -67,8 +70,10 @@ header {
   bottom: 0;
   left: 0;
   width: 100%;
-  height: 3px; /* Grosor de la línea */
-  background-color: #c9a96e; /* Tu color dorado */
+  height: 3px;
+  /* Grosor de la línea */
+  background-color: #c9a96e;
+  /* Tu color dorado */
   transform: scaleX(0);
   transform-origin: bottom center;
   transition: transform 0.3s ease;
@@ -102,16 +107,23 @@ header {
   display: none;
   position: absolute;
   top: 100%;
-  left: 50%; /* Lo centramos respecto a la palabra */
-  transform: translateX(-50%); /* Ajuste fino de centrado */
-  background-color: #111111; /* Negro mate premium */
+  left: 50%;
+  /* Lo centramos respecto a la palabra */
+  transform: translateX(-50%);
+  /* Ajuste fino de centrado */
+  background-color: #111111;
+  /* Negro mate premium */
   min-width: 120px;
   list-style: none;
-  padding: 8px 0; /* Un poco de aire arriba y abajo */
-  margin: 10px 0 0 0; /* Separación sutil del header */
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); /* Sombra suave de alta gama */
+  padding: 8px 0;
+  /* Un poco de aire arriba y abajo */
+  margin: 10px 0 0 0;
+  /* Separación sutil del header */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  /* Sombra suave de alta gama */
   z-index: 1000;
-  border: 1px solid #222; /* Borde interno casi imperceptible */
+  border: 1px solid #222;
+  /* Borde interno casi imperceptible */
 }
 
 /* Se activa con tu JS */
@@ -127,20 +139,25 @@ header {
 .dropdown-menu li a {
   display: block;
   padding: 10px 20px;
-  color: #ffffff !important; /* Texto blanco fino */
+  color: #ffffff !important;
+  /* Texto blanco fino */
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 300;
   letter-spacing: 1px;
-  text-transform: uppercase; /* Mayúsculas sutiles como tus otros botones */
-  text-align: center; /* Centrado sofisticado */
+  text-transform: uppercase;
+  /* Mayúsculas sutiles como tus otros botones */
+  text-align: center;
+  /* Centrado sofisticado */
   transition: all 0.3s ease;
 }
 
 /* HOVER: Al pasar el mouse, cambia a tu dorado insignia */
 .dropdown-menu li a:hover {
-  background-color: #1a1a1a; /* Oscurece el fondo del item */
-  color: #c9a96e !important; /* El dorado de tu marca */
+  background-color: #1a1a1a;
+  /* Oscurece el fondo del item */
+  color: #c9a96e !important;
+  /* El dorado de tu marca */
 }
 
 /* La flechita del menú */
@@ -148,14 +165,16 @@ header {
   font-size: 0.7rem;
   margin-left: 5px;
   display: inline-block;
-  color: inherit; /* Adopta el color del texto activo */
+  color: inherit;
+  /* Adopta el color del texto activo */
   transition: transform 0.3s ease;
 }
 
 /* Animación de la flechita cuando el menú está abierto */
 .dropdown.open .arrow {
   transform: rotate(180deg);
-  color: #c9a96e; /* La flechita se vuelve dorada al abrir */
+  color: #c9a96e;
+  /* La flechita se vuelve dorada al abrir */
 }
 
 
@@ -167,17 +186,17 @@ header {
 
 /* HAMBURGER */
 
-.hamburger{
-  display:none;
-  flex-direction:column;
-  cursor:pointer;
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
 }
 
-.hamburger span{
-  width:25px;
-  height:3px;
-  background:white;
-  margin:4px 0;
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 4px 0;
 }
 
 
@@ -186,128 +205,128 @@ header {
 
 /* HERO */
 
-.hero{
-  height:100vh;
-  background:url("../img/img-fondo.webp") center/cover no-repeat;
-  position:relative;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
+.hero {
+  height: 100vh;
+  background: url("../img/img-fondo.webp") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
-.overlay{
-  position:absolute;
-  width:100%;
-  height:100%;
-  background:rgba(0,0,0,0.5);
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
 }
 
-.hero-content{
-  position:relative;
-  z-index:2;
-  color:white;
-  max-width:700px;
-  animation:fadeIn 1.5s ease;
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  max-width: 700px;
+  animation: fadeIn 1.5s ease;
 }
 
-.hero-content h1{
-  font-size:4rem;
-  margin-bottom:20px;
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
 }
 
-.hero-content p{
-  margin-bottom:30px;
-  line-height:1.6;
+.hero-content p {
+  margin-bottom: 30px;
+  line-height: 1.6;
 }
 
-.btn{
-  background:#c9a96e;
-  color:white;
-  padding:15px 35px;
-  text-decoration:none;
-  border-radius:30px;
-  transition:0.3s;
+.btn {
+  background: #c9a96e;
+  color: white;
+  padding: 15px 35px;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
 }
 
-.btn:hover{
-  background:#111;
+.btn:hover {
+  background: #111;
 }
 
 /* SECTIONS */
 
-section{
-  padding:100px 0;
+section {
+  padding: 100px 0;
 }
 
-.section-title{
-  text-align:center;
-  margin-bottom:60px;
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
 }
 
-.section-title h2{
-  font-size:2.5rem;
+.section-title h2 {
+  font-size: 2.5rem;
 }
 
 /* CARDS */
 
-.cards{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-  gap:30px;
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
 }
 
-.card{
-  background:white;
-  border-radius:20px;
-  overflow:hidden;
-  box-shadow:0 5px 20px rgba(0,0,0,0.08);
-  transition:0.4s;
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.4s;
 }
 
-.card:hover{
-  transform:translateY(-10px);
+.card:hover {
+  transform: translateY(-10px);
 }
 
-.card img{
-  width:100%;
-  height:250px;
-  object-fit:cover;
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
 }
 
-.card-content{
-  padding:25px;
+.card-content {
+  padding: 25px;
 }
 
-.card-content h3{
-  margin-bottom:10px;
+.card-content h3 {
+  margin-bottom: 10px;
 }
 
-.card-content span{
-  color:#777;
+.card-content span {
+  color: #777;
 }
 
-.card-content h4{
-  margin:15px 0;
-  color:#c9a96e;
+.card-content h4 {
+  margin: 15px 0;
+  color: #c9a96e;
 }
 
-.card-content p{
-  margin-bottom:20px;
-  line-height:1.6;
+.card-content p {
+  margin-bottom: 20px;
+  line-height: 1.6;
 }
 
-.btn-card{
-  text-decoration:none;
-  color:white;
-  background:#111;
-  padding:10px 20px;
-  border-radius:25px;
-  transition:0.3s;
+.btn-card {
+  text-decoration: none;
+  color: white;
+  background: #111;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: 0.3s;
 }
 
-.btn-card:hover{
-  background:#c9a96e;
+.btn-card:hover {
+  background: #c9a96e;
 }
 
 
@@ -340,20 +359,23 @@ footer {
 .social-icons {
   display: flex;
   justify-content: center;
-  gap: 15px; /* Espacio entre los logos */
+  gap: 15px;
+  /* Espacio entre los logos */
   margin-top: 10px;
 }
 
 /* Estilos de los logos */
 .social-icons a {
   color: white;
-  font-size: 24px; /* Tamaño del logo */
+  font-size: 24px;
+  /* Tamaño del logo */
   transition: color 0.3s ease;
 }
 
 /* Efecto al pasar el mouse por encima de las redes */
 .social-icons a:hover {
-  color: #ccc; /* Podés cambiarlo por el color de tu marca o un tono gris */
+  color: #ccc;
+  /* Podés cambiarlo por el color de tu marca o un tono gris */
 }
 
 .copy {
@@ -388,7 +410,8 @@ footer {
 .linea-decorativa {
   border: none;
   height: 2px;
-  background-color: #c9a96e; /* O el color que uses de base */
+  background-color: #c9a96e;
+  /* O el color que uses de base */
   margin-bottom: 40px;
 }
 
@@ -411,7 +434,8 @@ footer {
 .form-group textarea {
   width: 100%;
   padding: 12px 15px;
-  border: 1px solid #111; /* Borde negro fino como la foto */
+  border: 1px solid #111;
+  /* Borde negro fino como la foto */
   font-size: 1rem;
   color: #333;
   outline: none;
@@ -433,7 +457,8 @@ footer {
   font-weight: bold;
   letter-spacing: 1px;
   cursor: pointer;
-  align-self: flex-start; /* Evita que el botón se estire a lo ancho */
+  align-self: flex-start;
+  /* Evita que el botón se estire a lo ancho */
   transition: background-color 0.3s ease;
 }
 
@@ -451,7 +476,8 @@ footer {
 .mapa-container {
   width: 100%;
   height: 300px;
-  border: 1px solid #111; /* Borde que enmarca el mapa */
+  border: 1px solid #111;
+  /* Borde que enmarca el mapa */
 }
 
 .mapa-container iframe {
@@ -485,19 +511,22 @@ footer {
 }
 
 .tabla-datos td:first-child {
-  width: 110px; /* Ancho fijo para las etiquetas del texto */
+  width: 110px;
+  /* Ancho fijo para las etiquetas del texto */
   color: #555;
 }
 
 /* Ajuste responsive para pantallas chicas */
 @media (max-width: 500px) {
   .contacto-wrapper {
-    grid-template-columns: 1fr; /* Pone una columna abajo de la otra en celular */
+    grid-template-columns: 1fr;
+    /* Pone una columna abajo de la otra en celular */
     gap: 30px;
   }
-  
+
   .btn-enviar {
-    width: 100%; /* El botón ocupa todo el ancho solo en celular */
+    width: 100%;
+    /* El botón ocupa todo el ancho solo en celular */
     text-align: center;
   }
 }
@@ -513,8 +542,10 @@ footer {
   top: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.4); /* Fondo oscuro más sutil y elegante */
-  backdrop-filter: blur(4px); /* EFECTO CLAVE: Desenfoca el fondo de la web */
+  background-color: rgba(0, 0, 0, 0.4);
+  /* Fondo oscuro más sutil y elegante */
+  backdrop-filter: blur(4px);
+  /* EFECTO CLAVE: Desenfoca el fondo de la web */
   justify-content: center;
   align-items: center;
   opacity: 0;
@@ -531,13 +562,17 @@ footer {
 .modal-contacto-contenido {
   background-color: #fff;
   padding: 40px;
-  border: 1px solid #eaeaea; /* Borde ultra fino y suave en lugar de negro fuerte */
+  border: 1px solid #eaeaea;
+  /* Borde ultra fino y suave en lugar de negro fuerte */
   text-align: center;
   max-width: 450px;
   width: 90%;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15); /* Sombra difuminada premium */
-  transform: translateY(-50px); /* Empieza un poco más arriba */
-  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Rebote fino */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  /* Sombra difuminada premium */
+  transform: translateY(-50px);
+  /* Empieza un poco más arriba */
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  /* Rebote fino */
 }
 
 /* Cuando el modal está activo, el recuadro baja a su posición original */
@@ -549,7 +584,8 @@ footer {
 .modal-contacto-contenido p {
   color: #222;
   font-size: 1.1rem;
-  font-weight: 300; /* Letra más delgada y sofisticada */
+  font-weight: 300;
+  /* Letra más delgada y sofisticada */
   margin-bottom: 30px;
   line-height: 1.6;
   letter-spacing: 0.3px;
@@ -564,16 +600,20 @@ footer {
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
-  letter-spacing: 2px; /* Letras más espaciadas estilo marca de lujo */
+  letter-spacing: 2px;
+  /* Letras más espaciadas estilo marca de lujo */
   text-transform: uppercase;
   transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 /* Animación al pasar el mouse por encima del botón */
 .btn-modal:hover {
-  background-color: #c9a96e; /* Cambia al dorado de tu marca */
-  transform: translateY(-2px); /* Sube un milímetro flotando */
-  box-shadow: 0 5px 15px rgba(201, 169, 110, 0.3); /* Brillo dorado suave abajo */
+  background-color: #c9a96e;
+  /* Cambia al dorado de tu marca */
+  transform: translateY(-2px);
+  /* Sube un milímetro flotando */
+  box-shadow: 0 5px 15px rgba(201, 169, 110, 0.3);
+  /* Brillo dorado suave abajo */
 }
 
 /* Animación al hacer clic físico en el botón */
@@ -696,13 +736,13 @@ footer {
 .propiedad-card {
   background-color: #fff;
   border: 1px solid #eaeaea;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .propiedad-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
 .card-img {
@@ -726,7 +766,8 @@ footer {
 .card-info {
   padding: 15px;
   display: flex;
-  justify-content: space-between; /* Separa los textos a la izq y el precio a la der */
+  justify-content: space-between;
+  /* Separa los textos a la izq y el precio a la der */
   align-items: flex-start;
 }
 
@@ -750,7 +791,8 @@ footer {
   font-size: 0.95rem;
   font-weight: bold;
   color: #222;
-  white-space: nowrap; /* Evita que el precio se parta en dos renglones */
+  white-space: nowrap;
+  /* Evita que el precio se parta en dos renglones */
   padding-left: 10px;
 }
 
@@ -764,15 +806,18 @@ footer {
 
 .propiedad-card {
   /* ... tus estilos anteriores ... */
-  transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease; /* Le sumamos opacity */
+  transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+  /* Le sumamos opacity */
 }
 
 
 /* --- MENSAJE DE SIN RESULTADOS --- */
 
 .no-results-msg {
-  display: none; /* Oculto por defecto */
-  grid-column: 1 / -1; /* Ocupa todo el ancho de la grilla */
+  display: none;
+  /* Oculto por defecto */
+  grid-column: 1 / -1;
+  /* Ocupa todo el ancho de la grilla */
   text-align: center;
   padding: 60px 20px;
   color: #777;
@@ -780,12 +825,14 @@ footer {
   font-weight: 300;
   letter-spacing: 0.5px;
   background-color: #ffffff;
-  border: 1px dashed #cccccc; /* Un borde sutil punteado */
+  border: 1px dashed #cccccc;
+  /* Un borde sutil punteado */
   margin-top: 10px;
 }
 
 .no-results-msg i {
-  color: #c9a96e; /* Icono en tu dorado insignia */
+  color: #c9a96e;
+  /* Icono en tu dorado insignia */
   margin-right: 8px;
   font-size: 1.2rem;
 }
@@ -795,16 +842,19 @@ footer {
 /* NOSOTROS */
 
 .nosotros-section {
-  padding-top: 140px; /* Espacio para que no lo tape el header fixed */
+  padding-top: 140px;
+  /* Espacio para que no lo tape el header fixed */
   padding-bottom: 80px;
-  background-color: #ffffff; /* Fondo blanco limpio */
+  background-color: #ffffff;
+  /* Fondo blanco limpio */
 }
 
 /* Título superior */
 .nosotros-header h2 {
   font-size: 2.5rem;
   color: #333;
-  font-weight: 300; /* Letra fina y elegante */
+  font-weight: 300;
+  /* Letra fina y elegante */
   margin-bottom: 10px;
 }
 
@@ -812,7 +862,8 @@ footer {
 .linea-decorativa {
   border: none;
   height: 2px;
-  background-color: #c9a96e; /* Tu dorado de marca (o usá el verde agua de tu captura si preferís) */
+  background-color: #c9a96e;
+  /* Tu dorado de marca (o usá el verde agua de tu captura si preferís) */
   margin-bottom: 40px;
 }
 
@@ -825,24 +876,32 @@ footer {
 .nosotros-imagen {
   width: 100%;
   height: auto;
-  max-height: 450px; /* Evita que se haga gigante verticalmente */
-  object-fit: cover; /* Recorta la imagen armónicamente sin deformarla */
-  border-bottom: 1px solid #ccc; /* Línea inferior sutil como en la foto */
+  max-height: 450px;
+  /* Evita que se haga gigante verticalmente */
+  object-fit: cover;
+  /* Recorta la imagen armónicamente sin deformarla */
+  border-bottom: 1px solid #ccc;
+  /* Línea inferior sutil como en la foto */
   padding-bottom: 15px;
 }
 
 /* Bloque de textos inferior */
 .nosotros-contenido {
-  max-width: 850px; /* Limita el ancho del texto para que sea cómodo de leer */
-  margin: 0 auto; /* Lo centra horizontalmente */
+  max-width: 850px;
+  /* Limita el ancho del texto para que sea cómodo de leer */
+  margin: 0 auto;
+  /* Lo centra horizontalmente */
 }
 
 .nosotros-contenido p {
   font-size: 1.05rem;
   color: #555;
-  line-height: 1.7; /* Separación cómoda entre líneas de texto */
-  margin-bottom: 25px; /* Espaciado entre párrafos */
-  text-align: justify; /* Alineación prolija en los bordes */
+  line-height: 1.7;
+  /* Separación cómoda entre líneas de texto */
+  margin-bottom: 25px;
+  /* Espaciado entre párrafos */
+  text-align: justify;
+  /* Alineación prolija en los bordes */
 }
 
 /* Resalte en negrita */
@@ -868,7 +927,8 @@ footer {
   object-fit: cover;
   border-radius: 20px;
   transition: 0.4s;
-  cursor: pointer; /* Muestra la manito al pasar el mouse */
+  cursor: pointer;
+  /* Muestra la manito al pasar el mouse */
 }
 
 .gallery img:hover {
@@ -877,21 +937,25 @@ footer {
 
 /* --- ESTILOS DEL LIGHTBOX (PANTALLA COMPLETA) --- */
 .lightbox {
-  display: none; /* Oculto por defecto */
+  display: none;
+  /* Oculto por defecto */
   position: fixed;
-  z-index: 2000; /* Bien arriba de todo */
+  z-index: 2000;
+  /* Bien arriba de todo */
   left: 0;
   top: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.9); /* Fondo negro traslúcido */
+  background-color: rgba(0, 0, 0, 0.9);
+  /* Fondo negro traslúcido */
   justify-content: center;
   align-items: center;
 }
 
 /* Esta clase se activa con JavaScript */
 .lightbox.active {
-  display: flex; /* Se muestra y centra la foto */
+  display: flex;
+  /* Se muestra y centra la foto */
 }
 
 .lightbox-content {
@@ -913,44 +977,52 @@ footer {
 }
 
 .lightbox-close:hover {
-  color: #c9a96e; /* Cambia a dorado al pasar el mouse */
+  color: #c9a96e;
+  /* Cambia a dorado al pasar el mouse */
 }
 
 /* Animación para que la foto se agrande suavemente al abrirse */
 @keyframes zoomIn {
-  from { transform: scale(0.9); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
 
 /* ANIMACIONES */
 
-.reveal{
-  opacity:0;
-  transform:translateY(40px);
-  transition:1s;
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s;
 }
 
-.reveal.active{
-  opacity:1;
-  transform:translateY(0);
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-@keyframes fadeIn{
-  from{
-    opacity:0;
-    transform:translateY(40px);
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
   }
 
-  to{
-    opacity:1;
-    transform:translateY(0);
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
 /* RESPONSIVE */
 
 @media (max-width: 768px) {
-  
+
   /* Muestra las tres rayitas del menú */
   .hamburger {
     display: flex !important;
@@ -959,26 +1031,28 @@ footer {
   /* Contenedor del Menú Desplegable Principal */
   #nav {
     position: absolute !important;
-    top: 100% !important; /* Se pega justo abajo del header negro */
+    top: 100% !important;
+    /* Se pega justo abajo del header negro */
     left: 0 !important;
     width: 100% !important;
-    height: auto !important; 
-    background-color: #111111 !important; /* Mismo negro mate premium de tu desktop */
+    height: auto !important;
+    background-color: #111111 !important;
+    /* Mismo negro mate premium de tu desktop */
     z-index: 9999 !important;
     box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.4) !important;
-    
+
     /* Configuración para la animación de cortina */
     max-height: 0 !important;
     opacity: 0 !important;
     overflow: hidden !important;
-    display: flex !important; 
+    display: flex !important;
     flex-direction: column !important;
     transition: max-height 0.4s ease-in-out, opacity 0.3s ease-in-out !important;
   }
 
   /* Cuando el menú hamburguesa se activa con tu JS */
   #nav.active {
-    max-height: 600px !important; 
+    max-height: 600px !important;
     opacity: 1 !important;
   }
 
@@ -986,34 +1060,37 @@ footer {
   .nav-links {
     display: flex !important;
     flex-direction: column !important;
-    align-items: stretch !important; /* Obliga a todos los items a usar el 100% del ancho */
+    align-items: stretch !important;
+    /* Obliga a todos los items a usar el 100% del ancho */
     width: 100% !important;
-    gap: 0 !important; /* Eliminamos el espacio de 30px de desktop */
+    gap: 0 !important;
+    /* Eliminamos el espacio de 30px de desktop */
     padding: 0 !important;
     margin: 0 !important;
   }
 
-  .nav-links > li {
+  .nav-links>li {
     width: 100% !important;
     display: block !important;
   }
 
   /* Links Principales (HOME, NOSOTROS, etc.) */
-  .nav-links > li > a {
+  .nav-links>li>a {
     display: block !important;
     padding: 20px 0 !important;
-    color: #ffffff !important; 
+    color: #ffffff !important;
     font-size: 1.1rem !important;
-    text-transform: uppercase !important; 
+    text-transform: uppercase !important;
     letter-spacing: 1px !important;
     text-align: center !important;
-    border-bottom: 1px solid #222222 !important; /* Separadores sutiles */
+    border-bottom: 1px solid #222222 !important;
+    /* Separadores sutiles */
     background: transparent !important;
   }
 
   /* Color dorado si el link está activo */
-  .nav-links > li > a.active {
-    color: #c9a96e !important; 
+  .nav-links>li>a.active {
+    color: #c9a96e !important;
   }
 
   /* ⚠️ DESACTIVAMOS LA LÍNEA EXPANSIVA DE PC EN MOBILE (Para que no rompa el diseño oscuro) */
@@ -1024,26 +1101,30 @@ footer {
   /* ==========================================
      SUBMENÚ DE INMUEBLES (VENTA / ALQUILER)
      ========================================== */
-  
-  .nav-links > li.dropdown {
+
+  .nav-links>li.dropdown {
     width: 100% !important;
     display: block !important;
   }
 
   .dropdown-menu {
-    position: static !important; /* Resetea el flotado absoluto de PC */
-    transform: none !important;  /* Elimina el translateX(-50%) que lo partía al medio */
-    left: 0 !important;          /* Resetea el centrado de PC */
-    width: 100% !important;     
+    position: static !important;
+    /* Resetea el flotado absoluto de PC */
+    transform: none !important;
+    /* Elimina el translateX(-50%) que lo partía al medio */
+    left: 0 !important;
+    /* Resetea el centrado de PC */
+    width: 100% !important;
     min-width: 100% !important;
     padding: 0 !important;
     margin: 0 !important;
-    box-shadow: none !important; /* Sin sombras internas flotantes */
+    box-shadow: none !important;
+    /* Sin sombras internas flotantes */
     border: none !important;
     background-color: transparent !important;
-    
+
     /* Manejo del colapso/animación */
-    display: block !important; 
+    display: block !important;
     max-height: 0 !important;
     overflow: hidden !important;
     transition: max-height 0.3s ease-out !important;
@@ -1051,14 +1132,15 @@ footer {
 
   /* Cuando tu JS le pone la clase .active a .dropdown-menu */
   .dropdown-menu.active {
-    max-height: 140px !important; 
+    max-height: 140px !important;
   }
 
   /* Filas verdes que muerden los bordes izquierdo y derecho */
   .dropdown-menu li {
-    background-color: #111111 !important; /* <--- REEMPLAZÁ ACÁ (Ejemplo: el dorado de tu marca) */
-    border-bottom: 1px solid #ffffff; 
-    width: 100% !important; 
+    background-color: #111111 !important;
+    /* <--- REEMPLAZÁ ACÁ (Ejemplo: el dorado de tu marca) */
+    border-bottom: 1px solid #ffffff;
+    width: 100% !important;
     display: block !important;
   }
 
@@ -1066,18 +1148,22 @@ footer {
   .dropdown-menu li a {
     display: block !important;
     width: 100% !important;
-    padding: 15px 0 15px 24px !important; /* 24px de espacio a la izquierda para la sangría */
-    color: #ffffff !important; /* Texto oscuro para leerse bien sobre el verde agua */
+    padding: 15px 0 15px 24px !important;
+    /* 24px de espacio a la izquierda para la sangría */
+    color: #ffffff !important;
+    /* Texto oscuro para leerse bien sobre el verde agua */
     font-size: 1rem !important;
     font-weight: bold !important;
-    text-transform: capitalize !important; /* "Venta" y "Alquiler" */
-    text-align: left !important; /* Tirados a la izquierda obligatoriamente */
+    text-transform: capitalize !important;
+    /* "Venta" y "Alquiler" */
+    text-align: left !important;
+    /* Tirados a la izquierda obligatoriamente */
     box-sizing: border-box !important;
   }
 
   /* Desactivamos el efecto hover oscuro de PC en el submenú mobile */
   .dropdown-menu li a:hover {
-    background-color: #c9a96e  !important; 
+    background-color: #c9a96e !important;
     color: #111111 !important;
   }
 }
