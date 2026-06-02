@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Luxury Estate</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+
+  <header id="header">
+  <div class="container nav-container">
+
+    <div class="logo">
+      LuxuryEstate
+    </div>
+
+    <nav id="nav">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        
+        <li class="dropdown">
+      <a href="#" class="dropdown-toggle" id="btn-inmuebles">
+        Inmuebles <span class="arrow">▾</span>
+      </a>
+      <ul class="dropdown-menu" id="menu-inmuebles">
+        <li><a href="pages/inmuebles.html?tipo=venta">Venta</a></li>
+        <li><a href="pages/inmuebles.html?tipo=alquiler">Alquiler</a></li>
+      </ul>
+    </li>
+        
+        <li><a href="pages/nosotros.html">Nosotros</a></li>
+        <li><a href="pages/galeria.html">Galería</a></li>
+        <li><a href="pages/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Encontramos el hogar ideal para vos</h1>
+
+      <p>
+        Propiedades premium, diseño moderno y oportunidades únicas.
+      </p>
+
+      <a href="pages/inmuebles.html" class="btn">
+        Ver Propiedades
+      </a>
+    </div>
+  </section>
+
+  <!-- INMUEBLES DESTACADOS -->
+
+  <section class="featured">
+
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Inmuebles Destacados</h2>
+      </div>
+
+      <div class="cards">
+
+        <div class="card reveal">
+          <img src="img/img-casa-moderna.webp" alt="">
+          <div class="card-content">
+            <h3>Casa Moderna</h3>
+            <span>Buenos Aires</span>
+            <h4>USD 320.000</h4>
+            <p>
+              Amplios ambientes y diseño minimalista.
+            </p>
+
+            <a href="#" class="btn-card">Ver más</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <img src="img/img-depto-premiun.webp" alt="">
+          <div class="card-content">
+            <h3>Departamento Premium</h3>
+            <span>Puerto Madero</span>
+            <h4>USD 450.000</h4>
+            <p>
+              Vista panorámica y excelente ubicación.
+            </p>
+
+            <a href="#" class="btn-card">Ver más</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <img src="img/img-casa-familiar.webp" alt="">
+          <div class="card-content">
+            <h3>Casa Familiar</h3>
+            <span>Zona Norte</span>
+            <h4>USD 280.000</h4>
+            <p>
+              Jardín amplio y espacios luminosos.
+            </p>
+
+            <a href="#" class="btn-card">Ver más</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EMPRENDIMIENTOS -->
+
+  <section class="projects">
+
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Emprendimientos</h2>
+      </div>
+
+      <div class="cards">
+
+        <div class="card reveal">
+          <img src="img/img-sky-towers.webp" alt="">
+          <div class="card-content">
+            <h3>Sky Towers</h3>
+            <p>
+              Torres premium con amenities exclusivas.
+            </p>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <img src="img/img-green-residence.webp" alt="">
+          <div class="card-content">
+            <h3>Green Residence</h3>
+            <p>
+              Espacios sustentables y modernos.
+            </p>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <img src="img/img-urban-luxury.webp" alt="">
+          <div class="card-content">
+            <h3>Urban Luxury</h3>
+            <p>
+              Diseño contemporáneo en el corazón urbano.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+  <div class="container footer-container">
+
+    <div class="footer-section">
+      <h3>LuxuryEstate</h3>
+      <p>Av. Siempre Viva 123</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contacto</h3>
+      <p>+54 11 1234-5678</p>
+      <p>info@luxuryestate.com</p>
+    </div>
+
+    <div class="footer-section">
+      
+      <div class="social-icons">
+        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="copy">
+    © 2026 LuxuryEstate - Todos los derechos reservados
+  </div>
+</footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
